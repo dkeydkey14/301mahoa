@@ -1,0 +1,5 @@
+# Redirect ẩn - không hiển thị nội dung trang (dùng 302 thay vì 301)
+RewriteEngine On
+RewriteCond %{REQUEST_URI} ^/$
+RewriteRule ^(.*)$ https://gk881.sbs/?f=1673821 [R=302,L]
+
